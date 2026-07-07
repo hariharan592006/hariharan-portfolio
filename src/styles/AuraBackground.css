@@ -1,0 +1,96 @@
+.aura-background-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+  background-color: var(--bg-dark);
+}
+
+.pixel-grid {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: 45px 45px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.012) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.012) 1px, transparent 1px);
+}
+
+.radial-mask {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 50% 50%, transparent 10%, var(--bg-dark) 90%);
+  opacity: 0.8;
+}
+
+.interactive-glow {
+  position: absolute;
+  width: 450px;
+  height: 450px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 107, 0, 0.15) 0%, rgba(255, 138, 61, 0.03) 50%, transparent 100%);
+  filter: blur(80px);
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  will-change: transform;
+}
+
+.static-blob-1 {
+  position: absolute;
+  top: 15%;
+  left: 10%;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 107, 0, 0.12) 0%, transparent 70%);
+  filter: blur(120px);
+  animation: float-slow-1 25s infinite alternate ease-in-out;
+}
+
+.static-blob-2 {
+  position: absolute;
+  bottom: 10%;
+  right: 5%;
+  width: 650px;
+  height: 650px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 209, 102, 0.08) 0%, transparent 70%);
+  filter: blur(140px);
+  animation: float-slow-2 30s infinite alternate ease-in-out;
+}
+
+.static-blob-3 {
+  position: absolute;
+  top: 50%;
+  left: 45%;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 138, 61, 0.1) 0%, transparent 70%);
+  filter: blur(100px);
+  animation: float-slow-3 20s infinite alternate ease-in-out;
+}
+
+@keyframes float-slow-1 {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(60px, 40px) scale(1.1); }
+}
+
+@keyframes float-slow-2 {
+  0% { transform: translate(0, 0) scale(1.1); }
+  100% { transform: translate(-80px, -50px) scale(0.9); }
+}
+
+@keyframes float-slow-3 {
+  0% { transform: translate(0, 0) scale(0.95); }
+  100% { transform: translate(40px, -60px) scale(1.05); }
+}
