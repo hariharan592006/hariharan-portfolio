@@ -107,6 +107,18 @@ export const projectsData: Project[] = [
     githubUrl: "https://github.com/hariharan592006",
     gradient: "linear-gradient(135deg, rgba(255, 107, 0, 0.4) 0%, rgba(255, 138, 61, 0.1) 100%)"
   },
+
+  {
+    id: "inksense-ai",
+    title: "InkSense AI – Smart Handwriting Digitization System",
+    category: "AI & Computer Vision",
+    description: "Developed an AI-powered smart clip-on device that captures handwritten content from ordinary paper and converts it into editable digital text. The system uses image preprocessing, AI-based handwriting recognition, and document management to support English and Tamil digitization.",
+    tech: ["React", "Vite", "FastAPI", "Python", "PaddleOCR-VL", "Supabase", "Raspberry Pi Camera Module 3", "ESP32-S3"],
+    liveUrl: "https://github.com/hariharan592006",
+    githubUrl: "https://github.com/hariharan592006",
+    gradient: "linear-gradient(135deg, rgba(102, 126, 234, 0.4) 0%, rgba(118, 75, 162, 0.1) 100%)"
+  },
+
   {
     id: "timetable-gen",
     title: "Automated Timetable Generator",
@@ -257,7 +269,7 @@ export const experienceData: Experience[] = [
     id: "exp-1",
     role: "B.Tech Undergraduate in AI & DS",
     company: "PSNA College of Engineering and Technology",
-    period: "2023 - Present",
+    period: "2024 - Present",
     description: [
       "Actively learning core principles of Artificial Intelligence, Data Science, and Computer Engineering structures.",
       "Developing high-impact projects combining machine learning pipelines, full-stack frameworks, and hardware prototypes.",
